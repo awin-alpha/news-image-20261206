@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun rank](https://make.fun/badge/news-image-20261206/awin-alpha/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun reward](https://make.fun/badge/news-image-20261206/awin-alpha/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 # The World in One Day — news-image-20261206
 
 One image summing up the world news of Sunday 6 December 2026: a front-page
